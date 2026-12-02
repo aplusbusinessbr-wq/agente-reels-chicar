@@ -7497,5 +7497,85 @@
     "youtube_id": null,
     "tiktok_id": "6b0ff7345d43b3f13530e4b3",
     "tipo": "foto"
+  },
+  {
+    "shortcode": "DgdaDGiREbv",
+    "data": "2026-12-02",
+    "horario_agendado": "18:39",
+    "youtube_id": "pRVAfC_N2Ns",
+    "tiktok_id": "6b108dac8b5954857391bd87"
+  },
+  {
+    "shortcode": "DgdItrAxdfP",
+    "data": "2026-12-02",
+    "horario_agendado": "18:54",
+    "youtube_id": "qXO35CPHBd0",
+    "tiktok_id": "6b108db6bb041c864df9bc17"
+  },
+  {
+    "shortcode": "DgdG3WHRVJi",
+    "data": "2026-12-02",
+    "horario_agendado": "19:09",
+    "youtube_id": "6h_3o_fzwlE",
+    "tiktok_id": "6b108dbffedae59ecfab0721"
+  },
+  {
+    "shortcode": "Dgc9bb9xvF6",
+    "data": "2026-12-02",
+    "horario_agendado": "19:24",
+    "youtube_id": "ysq5LWABUpI",
+    "tiktok_id": "6b108dc8fedae59ecfab0735"
+  },
+  {
+    "shortcode": "Dgc11QJRd2D",
+    "data": "2026-12-02",
+    "horario_agendado": "19:39",
+    "youtube_id": "38yjomv6gWI",
+    "tiktok_id": "6b108dd18fb6cccf3fdb0b4e"
+  },
+  {
+    "shortcode": "DgcnahkR8Qv",
+    "data": "2026-12-02",
+    "horario_agendado": "19:54",
+    "youtube_id": "zFntUuFgS0Y",
+    "tiktok_id": "6b108dda53b83f2a1ca66906"
+  },
+  {
+    "shortcode": "Dgcm0zpxKfM",
+    "data": "2026-12-02",
+    "horario_agendado": "20:09",
+    "youtube_id": "yYouj_Rno0Q",
+    "tiktok_id": "6b108de784757dbd083f4e47"
+  },
+  {
+    "shortcode": "Dgcknj8Rq5H",
+    "data": "2026-12-02",
+    "horario_agendado": "20:24",
+    "youtube_id": "T7hiseg-7UE",
+    "tiktok_id": "6b108df0f6c87a6e5e065d76"
+  },
+  {
+    "shortcode": "Dgcx7VoxNbb",
+    "data": "2026-12-02",
+    "horario_agendado": "19:00",
+    "youtube_id": null,
+    "tiktok_id": "6b108df3e50f812dfdf686a0",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "Dgc05wNCUs8",
+    "data": "2026-12-03",
+    "horario_agendado": "09:00",
+    "youtube_id": null,
+    "tiktok_id": "6b108dfa8fb6cccf3fdb0baf",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "Dgc07lljD0E",
+    "data": "2026-12-03",
+    "horario_agendado": "11:00",
+    "youtube_id": null,
+    "tiktok_id": "6b108dfee50f812dfdf686bc",
+    "tipo": "foto"
   }
 ]
