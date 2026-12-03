@@ -7577,5 +7577,26 @@
     "youtube_id": null,
     "tiktok_id": "6b108dfee50f812dfdf686bc",
     "tipo": "foto"
+  },
+  {
+    "shortcode": "DgfVzWvxmSH",
+    "data": "2026-12-03",
+    "horario_agendado": "12:10",
+    "youtube_id": "YQYO0HI59xY",
+    "tiktok_id": "6b1184306d021676ca047274"
+  },
+  {
+    "shortcode": "DgfP50oxHSM",
+    "data": "2026-12-03",
+    "horario_agendado": "12:25",
+    "youtube_id": "Z8Uwxj-N_TE",
+    "tiktok_id": "6b11843b46b6d0b0ddc6bb5a"
+  },
+  {
+    "shortcode": "DgfMxUrRzAF",
+    "data": "2026-12-03",
+    "horario_agendado": "12:40",
+    "youtube_id": "2kgS7yc7K10",
+    "tiktok_id": "6b118446ce1055be014aadf1"
   }
 ]
