@@ -7868,5 +7868,36 @@
     "youtube_id": null,
     "tiktok_id": "6b1749d77f4c4bd6135bcd2c",
     "tipo": "foto"
+  },
+  {
+    "shortcode": "Dgsf0-AxX00",
+    "data": "2026-12-08",
+    "horario_agendado": "20:40",
+    "youtube_id": "kWPzXz5gfY8",
+    "tiktok_id": "6b189317e9cb8880ad002a7a"
+  },
+  {
+    "shortcode": "DgsRsMRDM2i",
+    "data": "2026-12-09",
+    "horario_agendado": "09:00",
+    "youtube_id": null,
+    "tiktok_id": "6b1893227c305f3b80861b87",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "DgsYt_nxZDq",
+    "data": "2026-12-09",
+    "horario_agendado": "11:00",
+    "youtube_id": null,
+    "tiktok_id": "6b189326fe0c90e8f849d359",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "Dgs-Akyxtdd",
+    "data": "2026-12-09",
+    "horario_agendado": "13:00",
+    "youtube_id": null,
+    "tiktok_id": "6b189328ad6b18433a1aeec5",
+    "tipo": "foto"
   }
 ]
