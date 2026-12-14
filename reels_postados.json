@@ -8264,5 +8264,27 @@
     "youtube_id": null,
     "tiktok_id": "6b1e1d14973f13beaf8104d5",
     "tipo": "foto"
+  },
+  {
+    "shortcode": "Dg7k-1SxHzg",
+    "data": "2026-12-14",
+    "horario_agendado": "11:07",
+    "youtube_id": "dqBSFWnpQWA",
+    "tiktok_id": "6b1ff5d11ded04402440dd69"
+  },
+  {
+    "shortcode": "Dg7kj6SRw27",
+    "data": "2026-12-14",
+    "horario_agendado": "11:22",
+    "youtube_id": "I5PYJFV6zP0",
+    "tiktok_id": "6b1ff5dee2631824d1e354cd"
+  },
+  {
+    "shortcode": "Dg7DIgCx4_q",
+    "data": "2026-12-14",
+    "horario_agendado": "11:00",
+    "youtube_id": null,
+    "tiktok_id": "6b1ff5e11ded04402440dd79",
+    "tipo": "foto"
   }
 ]
