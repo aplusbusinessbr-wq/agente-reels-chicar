@@ -9051,5 +9051,72 @@
     "horario_agendado": "09:30",
     "youtube_id": "xYpLHF0_zRE",
     "tiktok_id": "6b2c5cac973432469c057052"
+  },
+  {
+    "shortcode": "DhVtbwpR42p",
+    "data": "2026-12-24",
+    "horario_agendado": "15:51",
+    "youtube_id": "bd4wcoBGe34",
+    "tiktok_id": "6b2d677329bcaaa1df1eb355"
+  },
+  {
+    "shortcode": "DhVbaw6xosi",
+    "data": "2026-12-24",
+    "horario_agendado": "16:06",
+    "youtube_id": "PQacOZxc1J4",
+    "tiktok_id": "6b2d677da478415c54b9f241"
+  },
+  {
+    "shortcode": "DhVUtZzR-X1",
+    "data": "2026-12-24",
+    "horario_agendado": "16:21",
+    "youtube_id": "1asQWjt_v0I",
+    "tiktok_id": "6b2d678584efe7f1ed9508e4"
+  },
+  {
+    "shortcode": "DhVQ3oOxPAo",
+    "data": "2026-12-24",
+    "horario_agendado": "16:36",
+    "youtube_id": "PjCZOfVlMWY",
+    "tiktok_id": "6b2d67902054f56a66e8fc00"
+  },
+  {
+    "shortcode": "DhVFmSUx6Ql",
+    "data": "2026-12-24",
+    "horario_agendado": "16:51",
+    "youtube_id": "M6zZF3Xscn4",
+    "tiktok_id": "6b2d6797d03b282f91dfb3e9"
+  },
+  {
+    "shortcode": "DhVCfYJRolo",
+    "data": "2026-12-24",
+    "horario_agendado": "17:00",
+    "youtube_id": null,
+    "tiktok_id": "6b2d679b84efe7f1ed95093d",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "DhVCyB6jMnG",
+    "data": "2026-12-24",
+    "horario_agendado": "19:00",
+    "youtube_id": null,
+    "tiktok_id": "6b2d679d2054f56a66e8fc35",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "DhVecLNkazL",
+    "data": "2026-12-25",
+    "horario_agendado": "09:00",
+    "youtube_id": null,
+    "tiktok_id": "6b2d67a3be783172af972622",
+    "tipo": "foto"
+  },
+  {
+    "shortcode": "DhVuP1WxP9p",
+    "data": "2026-12-25",
+    "horario_agendado": "11:00",
+    "youtube_id": null,
+    "tiktok_id": "6b2d67a52054f56a66e8fc53",
+    "tipo": "foto"
   }
 ]
